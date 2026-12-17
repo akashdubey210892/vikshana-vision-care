@@ -19,7 +19,7 @@ import mounikaPhoto from "../assets/Mounika_Reddy_Polu.png";
 import shwethaPhoto from "../assets/Shwetha_R.jpeg";
 
 export const contact = {
-  phone1: "8920847760", phone2: "8009537637", email: "drykkiran@gmail.com",
+  phone1: "8147763711", phone2: "8009537637", email: "drykkiran@gmail.com",
   address: "#63/2, Shree Sai Layout, Singanayakanahalli, Doddaballapur Main Road, Yelahanka, Bengaluru – 560064",
 };
 export const socialLinks = {

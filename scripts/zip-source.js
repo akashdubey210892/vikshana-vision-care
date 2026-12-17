@@ -17,6 +17,7 @@ const exclude = [
   "public/source-code.zip",
   ".lovable",
   "bun.lockb",
+  "bun.lock",
   "package-lock.json",
   ".DS_Store",
   "tmp",
